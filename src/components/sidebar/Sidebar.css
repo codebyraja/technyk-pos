@@ -1,0 +1,154 @@
+/* Sidebar Container */
+.petpooja-sidebar {
+  width: 250px;
+  background: #ffffff;
+  border-right: 1px solid #edf2f7;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+/* Logo Section */
+.sidebar-logo {
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.btn-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #64748b;
+  font-size: 16px;
+}
+
+/* Category Header (e.g. Daily Operations, Menu & Store Actions) */
+.submenu-hdr {
+  font-size: 11px;
+  font-weight: 700;
+  color: #8c98a4;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 16px 20px 8px 20px;
+  margin: 0;
+}
+
+/* Nav items */
+.sidebar-nav, .sidebar-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 18px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #334155;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border-radius: 6px;
+  margin: 2px 10px;
+}
+
+.nav-item-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu-icon {
+  font-size: 16px;
+  color: #64748b;
+}
+
+.menu-arrow {
+  font-size: 12px;
+  color: #94a3b8;
+  transition: transform 0.2s ease;
+}
+
+/* Hover Effect */
+.nav-link:hover {
+  background: #f8fafc;
+  color: #0284c7;
+}
+
+.nav-link:hover .menu-icon {
+  color: #0284c7;
+}
+
+/* Active State (Light Blue Background like the image) */
+.nav-link.active,
+.sub-nav-link.active,
+.child-nav-link.active {
+  background: #e0f2fe !important; /* Soft light blue */
+  color: #0284c7 !important;       /* Blue text */
+  font-weight: 600;
+}
+
+.nav-link.active .menu-icon {
+  color: #0284c7 !important;
+}
+
+/* Submenu Lists */
+.sub-menu-level-1 {
+  background: #fcfdfe;
+  padding-left: 14px;
+}
+
+.sub-nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 18px;
+  font-size: 13px;
+  color: #475569;
+  text-decoration: none;
+  border-radius: 4px;
+  margin: 2px 8px;
+}
+
+.sub-nav-link:hover {
+  color: #0284c7;
+}
+
+/* 3rd Level Submenu */
+.sub-menu-level-2 {
+  padding-left: 12px;
+}
+
+.child-nav-link {
+  display: block;
+  padding: 6px 16px;
+  font-size: 12.5px;
+  color: #64748b;
+  text-decoration: none;
+}
+
+.child-nav-link:hover {
+  color: #0284c7;
+}
+
+/* "New" Badge Tag */
+.badge-new {
+  font-size: 10px;
+  background-color: #e0e7ff;
+  color: #4f46e5;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
